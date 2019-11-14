@@ -17,9 +17,8 @@ The rising issue of expensive college tuition and student loans has affected mil
 ## How will it be addressed?
 The problem will be addressed by analyzing the data set while providing the context of the overall issue and impact. The analysis compares the ratio between different college tuition and the starting salary of students from various colleges. The ratio will then be used to calculate the value of a college, demonstrating if better a “better” life–defined by financial status in this case–is guaranteed with the price of a college education.
 ## Research Question
-1. Which college has the highest starting salary to tuition fee ratio?  
-2. Which degree has the highest starting salary to tuition fee ratio?  
-3. Which state is the best to work in based on its tax income and starting salary?
+1. How is the value of each college affected by the tuition and starting salary?
+2. How is the value of each state as a workplace affected by the tax income and starting salary?
 ## Possible Data Sets
 A possible data set that we could use is called "Where it Pays to Attend College"
 from [here](https://www.kaggle.com/wsj/college-salaries?fbclid=IwAR3NM-_MjuOc5UWDC3R2Y64zUctnw_ZKV308GWUpbQgYlMoj8Y6KvY-94s0) which is from Kaggle. In this file, it contains 3 data sets that contains the starting salary by degrees, by college, and by region.
