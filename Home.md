@@ -38,3 +38,4 @@ Through this project, I want to gain a better understanding of data science: wha
 We are still figuring out which path we want to take for this project. So far, we decided to conduct more research to find the "best" data set for our purpose.
 ## References
 [Main Data Set](https://www.kaggle.com/wsj/college-salaries)
+[Income Tax Data Set](https://taxfoundation.org/state-individual-income-tax-rates-brackets-2019/)
