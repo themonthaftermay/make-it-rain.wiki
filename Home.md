@@ -19,9 +19,10 @@ The problem will be addressed by analyzing the data set while providing the cont
 ## Research Question
 1. How is the value of each college affected by the tuition and starting salary?
 2. How is the value of a major affected by the starting salary?
-## Possible Data Sets
-A possible data set that we could use is called "Where it Pays to Attend College"
-from [here](https://www.kaggle.com/wsj/college-salaries?fbclid=IwAR3NM-_MjuOc5UWDC3R2Y64zUctnw_ZKV308GWUpbQgYlMoj8Y6KvY-94s0) which is from Kaggle. In this file, it contains 3 data sets that contains the starting salary by degrees, by college, and by region.
+## The Data Set
+The original data set that we will use is called ["Where it Pays to Attend College"](https://www.kaggle.com/wsj/college-salaries?fbclid=IwAR3NM-_MjuOc5UWDC3R2Y64zUctnw_ZKV308GWUpbQgYlMoj8Y6KvY-94s0). The Wall Street Journal created the Kaggle page, but the original data set is also present on the Wall Street Journal website. It was originally created to demonstrate which college, region, major, and type of school "leads" to the highest starting salary.
+
+In this file, it contains 3 data sets that contains the starting salary by degrees, by college, and by region.
 These data sets contain 50 majors and 320 schools. All of those data sets have 8 attributes that describes the starting salary and also the mid salary.
 ## Information Visualizations
 A possible visualization to present this data set is to create a map where each region contains information
