@@ -20,23 +20,36 @@ The problem will be addressed by analyzing the data set while providing the cont
 1. How is the value of each college affected by the tuition and starting salary?
 2. How is the value of a major affected by the starting salary?
 ## The Data Set
-The original data set that we will use is called ["Where it Pays to Attend College"](https://www.kaggle.com/wsj/college-salaries?fbclid=IwAR3NM-_MjuOc5UWDC3R2Y64zUctnw_ZKV308GWUpbQgYlMoj8Y6KvY-94s0). The Wall Street Journal created the Kaggle page, but the original data set is also present on the Wall Street Journal website. It was originally created to demonstrate which college, region, major, and type of school "leads" to the highest starting salary.
-
-In this file, it contains 3 data sets that contains the starting salary by degrees, by college, and by region.
-These data sets contain 50 majors and 320 schools. All of those data sets have 8 attributes that describes the starting salary and also the mid salary.
+The original data set that we will use is called ["Where it Pays to Attend College"](https://www.kaggle.com/wsj/college-salaries?fbclid=IwAR3NM-_MjuOc5UWDC3R2Y64zUctnw_ZKV308GWUpbQgYlMoj8Y6KvY-94s0). The Wall Street Journal created the Kaggle page, but the original data set is also present on the Wall Street Journal website. It was originally created to demonstrate which college, region, major, and type of school "leads" to the highest starting salary. 
+This file contains 3 data sets: the starting salary by degrees, by college, and by region.
+### Data Set 1: "Degrees that Pay Back"
+* Each observation (50 majors) represents one major.
+* Variables:
+   + Undergraduate Major
+   + Starting Median Salary
+   + Mid-Career Median Salary
+   + Percent change from Starting to Mid-Career Salary
+   + Mid-Career 10th Percentile Salary
+   + Mid-Career 25th Percentile Salary
+   + Mid-Career 75th Percentile Salary
+   + Mid-Career 90th Percentile Salary
+* More specific or uncommon majors were excluded.
+### Data Set 2: "Salaries by College Type"
+* Each observation (269 schools) represents one school.
+* Variables:
+   + School Name
+   + School Type
+   + Starting Median Salary
+   + Mid-Career Median Salary
+   + Mid-Career 10th Percentile Salary
+   + Mid-Career 25th Percentile Salary
+   + Mid-Career 75th Percentile Salary
+   + Mid-Career 90th Percentile Salary
+* Not all colleges across the US have been included.
+### (pros and cons + data wrangling)
 ## Information Visualizations
 A possible visualization to present this data set is to create a map where each region contains information
 about schools and majors that is the most valuable. Another possibility is to create a scatterplot to compare the two numerical variables, college tuition and starting salary.
-## Teamwork commitments
-We are meeting weekly on Tuesdays from 3:30 - 5:30. We decided to communicate via a group chat on Messenger.
-### Daniel Lin
-My individual goal for this project is to draw meaningful conclusions from Kaggle datasets, since I’m interested in data science competitions. My role is to collect and clean data pertaining to the starting salary of graduate students and their region in the United States. Additionally, I will generate and publish my results, including data visualizations. I will give feedback when there is an issue or a difference of opinion. Communication problems will be addressed by talking in person. If communication and work continues to break down, I will escalate the case to my T.A.
-### Matthew Purta
-My individual goal is to be able to draw conclusions that most people does not know and also conclusion that would be helpful to a lot of people. If I have a problem, I will solve it with direct communication with my group.
-### June Lee
-Through this project, I want to gain a better understanding of data science: what goes in finding an answer to an important question through the use of statistics? My role is to be a helpful teammate and work hard to achieve our objective of answering an important question about this world, using the knowledge we gained from class. When problems or concerns arise during our project, I will address it by talking to the teammates directly to find a solution.
-## Project questions/comments
-We are still figuring out which path we want to take for this project. So far, we decided to conduct more research to find the "best" data set for our purpose.
 ## References
 [Main Data Set](https://www.kaggle.com/wsj/college-salaries)   
 [Income Tax Data Set](https://taxfoundation.org/state-individual-income-tax-rates-brackets-2019/)
