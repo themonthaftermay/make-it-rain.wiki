@@ -1,4 +1,4 @@
-# make-it-rain // College Value Based On Starting Salary
+# College Value Based On Starting Salary
 ## Team Members
 * Daniel Lin  daniellin256@gmail.com  
 * June Lee leejune@uw.edu  
