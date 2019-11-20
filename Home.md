@@ -63,6 +63,10 @@ Our main approach for visualizing the data sets is using maps.
 * The income tax of each state will be plotted depending on the starting salary of each school/major and the tax bracket (low income, middle income, high income, etc). This will help the users determine the most "efficient" place to work.
 * The starting salary of each region will be plotted to visualize the starting salaries across the US.
 
+## Shiny Application
+
+## Conclusion
+
 ## References
 [Main Data Set](https://www.kaggle.com/wsj/college-salaries)   
 [Income Tax Data Set](https://taxfoundation.org/state-individual-income-tax-rates-brackets-2019/)
