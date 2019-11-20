@@ -66,7 +66,24 @@ Our main approach for visualizing the data sets is using maps.
 ## Shiny Application
 
 ## Conclusion
+The project’s strengths are that it is extremely relevant. For one, students at the University of Washington often determine their major based on median salaries post graduation. Our discussion of student debt in America is also relevant to our place and time. Furthermore, the project strongly reveals the relationships between college, major, median income, and region through visualizations such as maps and bar graphs. We obtained our data from a robust and reliable news source. The project’s weaknesses are that it could use more specificity. For instance, the dataset broadly categorizes colleges into U.S. regions, not states. Furthermore, it’s harder for us to geographically analyze the dataset because we are not provided the coordinates of each school.  
+The main lessons that we’ve learned are that there is enormous incentives to move into STEM majors. Such majors get paid considerably more than their counterparts. Furthermore, education on the East Coast is extremely rewarding with respect to income. While the value of college has remained relatively stable, the cost has increased dramatically.  
+Future work to be pursued in this subject may include income disparities between the coastal regions and the rural parts of America. Further analysis could be done on the resources provided to public institutions compared to private ones, or funding in rural states versus urban areas.
 
 ## References
 [Main Data Set](https://www.kaggle.com/wsj/college-salaries)   
 [Income Tax Data Set](https://taxfoundation.org/state-individual-income-tax-rates-brackets-2019/)
+
+## Appendix 1: Data Dictionary
+
+## Appendix 2: Reflections
+### Daniel
+### June
+So far, I've learned more about the Shiny app and the collaborative process of coding. Some frustration came along with coding enigmas–trying to create a Shiny app from scratch-but also from trying to prevent merge conflicts. Also, it was sometimes disappointing to discard ideas due to the lack of skill or knowledge about the app itself. Some things just weren't possible to execute. However, I think our team overcame this by presenting alternatives to original ideas. After going through these struggles, it was really satisfying to see our app completed and running after hours of work. One thing I would do differently is changing our working schedule; I think we could've worked more ahead. This project has not only helped me as a coder–by presenting a whole new challenge–but also as a thinker-by pushing me into a new experience of working with teammates to code. This is my first time creating anything related to data science, and it's been an interesting ride!
+
+## Appendix 3: Use of Envisioning Cards
+Envisioning cards were used throughout the creation of this project.
+* **Stakeholders**: Indirect Stakeholders
+We considered who would be affected by our project: colleges included in our project, college students, college applicants, and employers.
+* **Values**: Evaluate User Experience of Values
+The values of the users may be affected by how we define the "value" of each college or major. Since we are measuring the "value" in financial terms, some users that value education more than financial aspects may feel that their view on "value" may change.
