@@ -76,7 +76,13 @@ Future work to be pursued in this subject may include income disparities between
 [Income Tax Data Set](https://taxfoundation.org/state-individual-income-tax-rates-brackets-2019/)
 
 ## Appendix 1: Data Dictionary
-
+| Variable Name          | Description                                                 | Data Type | Measurement Type |
+|------------------------|-------------------------------------------------------------|-----------|------------------|
+| Starting Median Salary | The median starting salary of a student just out of college | integer   | numerical        |
+| Tuition                | The annual cost to attend a university                      | integer   | numerical        |
+| Undergraduate Major    | Major being pursued at university                           | string    | categorical      |
+| Region                 | The region of the United States (e.g. Midwest, Northeast)   | string    | categical        |
+| School Name            | Name of university                                          | string    | nominal          |
 ## Appendix 2: Reflections
 ### Daniel
 I've learned a great deal about collaboration in coding. Namely, how to use GitHub for version control and merge conflicts. More profoundly, I've learned how to divide programming and writing tasks to optimize for different skills, time constraints, and interests. Technically speaking, I've also learned a great deal about R and how to build a Shiny app. The data visualization aspects of this class informed my ability to design graphs and maps in our web application. It was satisfying finally getting the code to run as intended. Most frustrating of all was having to learn many aspects of the app on our own, through tedious web searching and trial and error. In the future, I would organize our workload and our production timeline better. This project felt rushed and like controlled chaos at times. Nevertheless, the project still positioned me to think creatively about visualizations and aspects of data that could be analyzed, visualized, and related.
