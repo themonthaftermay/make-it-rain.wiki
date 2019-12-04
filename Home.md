@@ -23,8 +23,9 @@ The rising issue of expensive college tuition and student loans has affected mil
 The problem will be addressed by analyzing the data set while providing the context of the overall issue and impact. The analysis compares the ratio between different college tuition and the starting salary of students from various colleges. The ratio will then be used to calculate the value of a college, demonstrating if better a “better” life–defined by financial status in this case–is guaranteed with the price of a college education.
 
 ## Research Question
-1. How is the value of each college affected by the tuition and starting salary?
+1. How is the value of each college affected by the starting salary?
 2. How is the value of a major affected by the starting salary?
+3. Which area (for working) compensates for the value of college?
 
 ## The Data Set
 The original data set that we will use is called ["Where it Pays to Attend College"](https://www.kaggle.com/wsj/college-salaries?fbclid=IwAR3NM-_MjuOc5UWDC3R2Y64zUctnw_ZKV308GWUpbQgYlMoj8Y6KvY-94s0). The Wall Street Journal created the Kaggle page, but the original data set is also present on the Wall Street Journal website. It was originally created to demonstrate which college, region, major, and type of school "leads" to the highest starting salary.  
@@ -58,7 +59,7 @@ More information about these data sets can be found in *Appendix 1: Data Diction
 
 ## Information Visualizations
 Our main approach for visualizing the data sets is using maps. 
-* The difference between the starting median salary, mid-career, and tuition will be visualized by using a bar graph after a college has been selected.
+* The rise of college tuition over the past 50 years will be displayed on a scatterplot.
 * The mid-career salaries will be displayed by each percentile through a bar graph along with the first bar graph. 
 * The income tax of each state will be plotted depending on the starting salary of each school/major and the tax bracket (low income, middle income, high income, etc). This will help the users determine the most "efficient" place to work.
 * The starting salary of each region will be plotted to visualize the starting salaries across the US.
@@ -68,7 +69,7 @@ In this shiny application, we load our data using the read.csv function. There a
 
 ## Conclusion
 The project’s strengths are that it is extremely relevant. For one, students at the University of Washington often determine their major based on median salaries post graduation. Our discussion of student debt in America is also relevant to our place and time. Furthermore, the project strongly reveals the relationships between college, major, median income, and region through visualizations such as maps and bar graphs. We obtained our data from a robust and reliable news source. The project’s weaknesses are that it could use more specificity. For instance, the dataset broadly categorizes colleges into U.S. regions, not states. Furthermore, it’s harder for us to geographically analyze the dataset because we are not provided the coordinates of each school.  
-The main lessons that we’ve learned are that there is enormous incentives to move into STEM majors. Such majors get paid considerably more than their counterparts. Furthermore, education on the East Coast is extremely rewarding with respect to income. While the value of college has remained relatively stable, the cost has increased dramatically.  
+Key takeaways from our research are that the most lucrative professions tend to be engineering related. Case in point: chemical, computer, electrical, and mechanical engineering are the top five best paying majors out of college. However, the best paying degree out of college is actually Physician Assistant. Chemical engineering offers among the best mid-career salary, in large part due to its high demand in the petroleum industry. Spanish, religion, education, and interior design ranked among the worst majors for starting salary. The colleges that offered the best starting salary were California Institute of Technology, Massachusetts Institute of Technology, Harvey Mudd, Princeton, and Harvard. Schools in California and the northeastern corridor were the best regions to attend college for good salary. Finally, our analysis revealed that the price of college has nearly tripled in the last fifty years.
 Future work to be pursued in this subject may include income disparities between the coastal regions and the rural parts of America. Further analysis could be done on the resources provided to public institutions compared to private ones, or funding in rural states versus urban areas.
 
 ## References
