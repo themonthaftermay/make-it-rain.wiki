@@ -72,9 +72,11 @@ The project’s strengths are that it is extremely relevant. For one, students a
 Key takeaways from our research are that the most lucrative professions tend to be engineering related. Case in point: chemical, computer, electrical, and mechanical engineering are the top five best paying majors out of college. However, the best paying degree out of college is actually Physician Assistant. Chemical engineering offers among the best mid-career salary, in large part due to its high demand in the petroleum industry. Spanish, religion, education, and interior design ranked among the worst majors for starting salary. The colleges that offered the best starting salary were California Institute of Technology, Massachusetts Institute of Technology, Harvey Mudd, Princeton, and Harvard. Schools in California and the northeastern corridor were the best regions to attend college for good salary. Finally, our analysis revealed that the price of college has nearly tripled in the last fifty years.
 Future work to be pursued in this subject may include income disparities between the coastal regions and the rural parts of America. Further analysis could be done on the resources provided to public institutions compared to private ones, or funding in rural states versus urban areas.
 
-## References
+## References (Other Data Sets Used)
 [Main Data Set](https://www.kaggle.com/wsj/college-salaries)   
-[Income Tax Data Set](https://taxfoundation.org/state-individual-income-tax-rates-brackets-2019/)
+[Income Tax Data Set 1](https://www.nerdwallet.com/blog/taxes/state-income-tax-rates/)
+[Income Tax Data Set 2](https://www.thebalance.com/state-income-tax-rates-3193320)
+[Tuition by Year](https://nces.ed.gov/programs/digest/d17/tables/dt17_330.10.asp)  
 
 ## Appendix 1: Data Dictionary
 | Variable Name          | Description                                                 | Data Type | Measurement Type |
