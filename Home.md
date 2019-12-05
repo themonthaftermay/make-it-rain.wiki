@@ -74,8 +74,8 @@ Future work to be pursued in this subject may include income disparities between
 
 ## References (Other Data Sets Used)
 [Main Data Set](https://www.kaggle.com/wsj/college-salaries)   
-[Income Tax Data Set 1](https://www.nerdwallet.com/blog/taxes/state-income-tax-rates/)
-[Income Tax Data Set 2](https://www.thebalance.com/state-income-tax-rates-3193320)
+[Income Tax Data Set 1](https://www.nerdwallet.com/blog/taxes/state-income-tax-rates/)  
+[Income Tax Data Set 2](https://www.thebalance.com/state-income-tax-rates-3193320)  
 [Tuition by Year](https://nces.ed.gov/programs/digest/d17/tables/dt17_330.10.asp)  
 
 ## Appendix 1: Data Dictionary
